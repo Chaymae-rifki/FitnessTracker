@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">FitnessTracker</string>
+    <string name="exercise_name_placeholder">Nom de l\'exercice</string>
+    <string name="exercise_details_placeholder">Séries x Reps</string>
+    <string name="date_placeholder">Date</string>
+</resources>
